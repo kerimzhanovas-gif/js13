@@ -1,0 +1,12 @@
+{
+  "base": "som",
+  "currencies": [
+    { "code": "som",     "name": "Сом",                "symbol": "с",  "rate": 1 },
+    { "code": "bat",     "name": "Летучая мышь",       "symbol": "🦇", "rate": 5 },
+    { "code": "skull",   "name": "Золотой череп",      "symbol": "💀", "rate": 12 },
+    { "code": "spark",   "name": "Искра Франкенштейна", "symbol": "⚡", "rate": 25 },
+    { "code": "pearl",   "name": "Морская жемчужина",  "symbol": "🫧", "rate": 40 },
+    { "code": "ruby",    "name": "Кровавый рубин",     "symbol": "💎", "rate": 60 },
+    { "code": "scarab",  "name": "Египетский скарабей", "symbol": "🪲", "rate": 150 }
+  ]
+}
